@@ -288,7 +288,7 @@ export class AssistanceService {
 
     while (turn < maxTurns) {
       const response = await ai.models.generateContent({
-        model: 'gemini-3.1-flash-lite-preview',
+        model: 'gemini-3.5-flash-lite',
         contents: contents,
         config: {
           systemInstruction: { parts: [{ text: systemPrompt }] },
