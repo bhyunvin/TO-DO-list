@@ -57,14 +57,14 @@ describe('CryptUtil (암호화 유틸리티)', () => {
       expect(emptyDecrypted).toBe('');
     });
 
-    it('복호화 중 유효하지 않은 암호문 형식에 대해 에러를 던져야 함', () => {
+    it('복호화 중 유효하지 않은 암호문 형식에 대해 에러를 던져야 함', async () => {
       const promise = decryptSymmetric('invalid-format');
-      return expect(promise).rejects.toThrow('유효하지 않은 암호문 형식입니다');
+      await expect(promise).rejects.toThrow('유효하지 않은 암호문 형식입니다');
     });
 
-    it('올바른 형식이나 유효하지 않은 hex인 경우 에러를 던져야 함', () => {
+    it('올바른 형식이나 유효하지 않은 hex인 경우 에러를 던져야 함', async () => {
       const promise = decryptSymmetric('zz:yy:xx');
-      return expect(promise).rejects.toThrow('데이터 복호화에 실패했습니다');
+      await expect(promise).rejects.toThrow('데이터 복호화에 실패했습니다');
     });
   });
 

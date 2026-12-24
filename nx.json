@@ -17,13 +17,17 @@
       "dependsOn": ["^build"],
       "inputs": ["default", "^default"]
     },
+    "check": {
+      "cache": true,
+      "inputs": ["default", "^default", "{projectRoot}/tsconfig.json"]
+    },
     "test": {
       "cache": true,
       "inputs": ["default", "^default", "{workspaceRoot}/jest.preset.js"]
     },
     "lint": {
       "cache": true,
-      "inputs": ["default", "{workspaceRoot}/.eslintrc.json"]
+      "inputs": ["default", "{projectRoot}/eslint.config.mjs"]
     },
     "format": {
       "cache": true

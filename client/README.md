@@ -76,7 +76,7 @@ client/
 
 ## 사전 요구사항
 
-- Bun 1.0.0 이상
+- Bun 1.5.0 이상
 
 ## 설치 방법
 
@@ -355,7 +355,7 @@ client/
 
 ## Prerequisites
 
-- Bun 1.0.0 or higher
+- Bun 1.5.0 or higher
 
 ## Installation
 

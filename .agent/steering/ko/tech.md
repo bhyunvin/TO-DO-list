@@ -30,9 +30,9 @@
 - **테마**: 동적 라이트/다크 모드를 위한 CSS Custom Properties
 
 ## 개발 도구
-- **런타임**: Bun 1.0.0+
+- **런타임**: Bun 1.5.0+
 - **패키지 매니저**: Bun (npm workspaces 호환)
-- **코드 포맷팅**: Prettier (작은따옴표, 후행 쉼표)
+- **코드 포맷팅 / 린팅 / 타입 체크**: Bun 내장 도구 체인 (`bun fmt`, `bun lint`, `bun check`)
 - **프로세스 관리**: 여러 서비스 실행을 위한 Concurrently
 
 ## 공통 명령어

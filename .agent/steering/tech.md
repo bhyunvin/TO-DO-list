@@ -30,9 +30,9 @@
 - **Theming**: CSS Custom Properties for dynamic light/dark mode
 
 ## Development Tools
-- **Runtime**: Bun 1.0.0+
+- **Runtime**: Bun 1.5.0+
 - **Package Manager**: Bun (npm workspaces compatible)
-- **Code Formatting**: Prettier (single quotes, trailing commas)
+- **Code Formatting / Linting / Type Checking**: Bun Built-in Toolchain (`bun fmt`, `bun lint`, `bun check`)
 - **Process Management**: Concurrently for running multiple services
 
 ## Common Commands

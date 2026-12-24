@@ -62,7 +62,7 @@ src/
 
 ## 사전 요구사항
 
-- Bun 1.0.0 이상
+- Bun 1.5.0 이상
 - PostgreSQL
 
 ## 설치 및 실행
@@ -204,7 +204,7 @@ src/
 
 ## Prerequisites
 
-- Bun 1.0.0 or higher
+- Bun 1.5.0 or higher
 - PostgreSQL
 
 ## Installation & Running

@@ -30,7 +30,6 @@
     "noFallthroughCasesInSwitch": false,
 
     /* Workspace */
-    "baseUrl": ".",
     "paths": {
       "@/*": ["./src/*"],
       "@todo/backend/*": ["../src/*"]

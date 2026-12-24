@@ -1,12 +1,12 @@
 import { Elysia } from 'elysia';
-import { swagger } from '@elysiajs/swagger';
+import { openapi } from '@elysiajs/openapi';
 
 /**
  * Swagger 문서화 플러그인
  * API 문서를 자동 생성하고 /swagger 경로에서 제공합니다.
  */
 export const swaggerPlugin = new Elysia({ name: 'swagger' }).use(
-  swagger({
+  openapi({
     documentation: {
       info: {
         title: 'To-Do List API',

@@ -43,7 +43,7 @@ const testFetch = async (input: RequestInfo | URL, init?: RequestInit) => {
 };
 
 // 테스트 기간 중 Temporal Dead Zone (TDZ) 초기화 문제를 피하기 위해 함수로 내보냄
-export const getApi = () =>
+export const getApi = (): ReturnType<typeof treaty<App>> =>
   treaty<App>(TEST_BASE_URL, {
     fetcher: testFetch as typeof fetch,
   });

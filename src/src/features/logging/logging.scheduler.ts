@@ -40,7 +40,10 @@ export class LoggingScheduler {
         `${result.affected || 0}개의 만료된 로그가 삭제되었습니다.`,
       );
     } catch (error) {
-      this.logger.error('만료된 로그 삭제 실패', error);
+      this.logger.error(
+        '만료된 로그 삭제 실패',
+        error instanceof Error ? error.stack : undefined,
+      );
     }
 
     // 2. IP 익명화 (각 테이블)
@@ -77,7 +80,10 @@ export class LoggingScheduler {
             );
           }
         } catch (error) {
-          this.logger.error(`${table.name} 테이블의 IP 익명화 실패`, error);
+          this.logger.error(
+            `${table.name} 테이블의 IP 익명화 실패`,
+            error instanceof Error ? error.stack : undefined,
+          );
         }
       }),
     );

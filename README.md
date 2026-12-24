@@ -48,9 +48,9 @@
 - **보안**: DOMPurify
 
 ### 개발 도구
-- **런타임**: Bun 1.0.0+
+- **런타임**: Bun 1.5.0+
 - **패키지 매니저**: Bun (npm workspaces 호환)
-- **코드 포맷팅**: Prettier
+- **코드 포맷팅 / 린팅 / 타입 체크**: Bun 내장 도구 체인 (`bun fmt`, `bun lint`, `bun check`)
 - **프로세스 관리**: Concurrently
 
 ## 프로젝트 구조
@@ -315,9 +315,9 @@ A full-stack TO-DO List application built with modern web technologies. Provides
 - **Security**: DOMPurify
 
 ### Development Tools
-- **Runtime**: Bun 1.0.0+
+- **Runtime**: Bun 1.5.0+
 - **Package Manager**: Bun (npm workspaces compatible)
-- **Code Formatting**: Prettier
+- **Code Formatting / Linting / Type Checking**: Bun Built-in Toolchain (`bun fmt`, `bun lint`, `bun check`)
 - **Process Management**: Concurrently
 
 ## Project Structure

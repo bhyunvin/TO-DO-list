@@ -1,10 +1,12 @@
 import globals from "globals";
 import pluginJs from "@eslint/js";
 import tseslint from "typescript-eslint";
-import eslintPluginPrettierRecommended from "eslint-plugin-prettier/recommended";
 import sonarjs from "eslint-plugin-sonarjs";
 
 export default [
+    {
+        ignores: ["**/node_modules/**", "**/dist/**", "**/coverage/**", "**/.DS_Store"],
+    },
     {
         files: ["**/*.ts"],
         languageOptions: {
@@ -17,7 +19,6 @@ export default [
     pluginJs.configs.recommended,
     ...tseslint.configs.recommended,
     sonarjs.configs.recommended,
-    eslintPluginPrettierRecommended,
     {
         rules: {
             "@typescript-eslint/no-unused-vars": [

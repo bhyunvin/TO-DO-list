@@ -27,7 +27,11 @@
     "preview": "bun x --bun vite preview",
     "test": "bun test --env-file=../.env.test",
     "coverage": "bun test --coverage --env-file=../.env.test",
-    "lint": "bun run eslint src"
+    "check": "bun check -i --no-script",
+    "format": "bun fmt --no-script src",
+    "format:check": "bun fmt --no-script --check src",
+    "lint": "bun lint --no-script src",
+    "lint:fix": "bun lint --no-script --fix src"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.5",
@@ -45,13 +49,13 @@
     "eslint-plugin-react": "^7.37.5",
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-refresh": "^0.4.26",
-    "eslint-plugin-sonarjs": "^4.2.2",
-    "eslint-plugin-testing-library": "^7.16.2",
+    "eslint-plugin-sonarjs": "^4.2.3",
+    "eslint-plugin-testing-library": "^7.16.3",
     "globals": "^17.13.0",
-    "happy-dom": "^20.14.6",
+    "happy-dom": "^21.0.4",
     "terser": "^5.51.2",
     "typescript": "^5.9.3",
-    "typescript-eslint": "^8.71.2",
+    "typescript-eslint": "^8.77.0",
     "vite": "^7.3.7"
   }
 }
