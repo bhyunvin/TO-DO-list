@@ -326,7 +326,7 @@
 }
 
 /* 고대비 모드 지원 */
-@media (prefers-contrast: high) {
+@media (prefers-contrast: more) {
   .message-bubble,
   .message-avatar {
     border: 2px solid currentColor;

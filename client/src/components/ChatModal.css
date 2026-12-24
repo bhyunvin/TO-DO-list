@@ -500,7 +500,7 @@ body.modal-open,
 }
 
 /* 고대비 모드 지원 */
-@media (prefers-contrast: high) {
+@media (prefers-contrast: more) {
   .chat-modal .modal-content {
     border: 2px solid currentColor;
   }

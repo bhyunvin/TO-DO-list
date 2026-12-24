@@ -21,7 +21,8 @@
     "lint": "bun run nx run-many --target=lint --all",
     "lint:fix": "bun run nx run-many --target=lint:fix --all",
     "test": "bun test --env-file=../.env.test",
-    "coverage": "bun test --coverage --env-file=../.env.test"
+    "coverage": "bun test --coverage --env-file=../.env.test",
+    "ready": "bun audit && bun run format:check && bun run check && bun run lint && bun run build"
   },
   "engines": {
     "bun": ">=1.5.0"

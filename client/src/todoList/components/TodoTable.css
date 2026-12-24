@@ -134,6 +134,12 @@
   animation: actionMenuFadeInLeft 0.15s ease-out;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  .action-menu {
+    animation: none;
+  }
+}
+
 /* 팝업 메뉴 안의 버튼 */
 .action-menu .btn {
   display: flex;

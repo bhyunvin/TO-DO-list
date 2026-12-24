@@ -25,7 +25,11 @@
   font-size: 1.5rem;
   font-weight: bold;
   cursor: pointer;
-  transition: all 0.2s;
+  transition:
+    background-color 0.2s,
+    border-color 0.2s,
+    color 0.2s,
+    transform 0.2s;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -103,7 +107,9 @@
   padding: 6px 12px;
   color: var(--text-primary);
   cursor: pointer;
-  transition: all 0.2s;
+  transition:
+    background-color 0.2s,
+    border-color 0.2s;
   font-size: 0.95rem;
   display: flex;
   align-items: center;
@@ -205,6 +211,13 @@
 
 .water-tracker-icon.filling {
   animation: fillWater 0.4s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .water-tracker-icon,
+  .water-tracker-icon.filling {
+    animation: none;
+  }
 }
 
 /* 반응형 디자인 */

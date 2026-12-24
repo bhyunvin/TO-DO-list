@@ -456,7 +456,10 @@
   color: #212529; /* 라이트 모드 텍스트 (다크) */
   border: 1px solid #212529; /* 라이트 모드 테두리 (다크) */
   background-color: transparent;
-  transition: all 0.2s ease-in-out;
+  transition:
+    color 0.2s ease-in-out,
+    background-color 0.2s ease-in-out,
+    border-color 0.2s ease-in-out;
 }
 
 .btn.btn-outline-adaptive:hover,

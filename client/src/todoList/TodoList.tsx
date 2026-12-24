@@ -557,10 +557,11 @@ const TodoContainer = () => {
       if (
         typeof updatedUser === 'object' &&
         'profileImage' in updatedUser &&
+        typeof updatedUser.profileImage === 'string' &&
         updatedUser.profileImage
       ) {
         const timestamp = Date.now();
-        const profileImageStr = String(updatedUser.profileImage);
+        const profileImageStr = updatedUser.profileImage;
         // 이미 쿼리 파라미터가 있는지 확인
         const separator = profileImageStr.includes('?') ? '&' : '?';
         userToLogin = {

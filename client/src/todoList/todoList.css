@@ -149,6 +149,12 @@
   animation: dropdownFadeIn 0.15s ease-out;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  .user-dropdown-menu {
+    animation: none;
+  }
+}
+
 /* 드롭다운 구분선 */
 .user-dropdown-menu .dropdown-divider {
   height: 0;
