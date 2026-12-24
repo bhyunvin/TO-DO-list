@@ -85,7 +85,6 @@ myTodoApp/
 ├── upload/                      # 파일 업로드 임시 저장소 (Cloudinary 사용)
 ├── .agent/                      # Agent 설정 및 스티어링 규칙
 ├── package.json                 # 워크스페이스 구성
-├── .nvmrc                       # Node 버전 명세
 └── README.md
 ```
 
@@ -352,7 +351,6 @@ myTodoApp/
 ├── upload/                      # File upload storage
 ├── .kiro/                       # Kiro settings and steering rules
 ├── package.json                 # Workspace configuration
-├── .nvmrc                       # Node version specification
 └── README.md
 ```
 

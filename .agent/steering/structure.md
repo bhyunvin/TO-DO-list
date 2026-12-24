@@ -7,8 +7,7 @@ myTodoApp/
 ├── client/              # React frontend application
 ├── src/                 # ElysiaJS backend application  
 ├── node_modules/        # Root dependencies
-├── package.json         # Workspace configuration
-└── .nvmrc              # Node version specification
+└── package.json         # Workspace configuration
 ```
 
 ## Backend Structure (`src/`)

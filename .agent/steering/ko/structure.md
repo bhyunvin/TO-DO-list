@@ -7,8 +7,7 @@ myTodoApp/
 ├── client/              # React 프론트엔드 애플리케이션
 ├── src/                 # ElysiaJS 백엔드 애플리케이션
 ├── node_modules/        # 루트 의존성
-├── package.json         # 워크스페이스 구성
-└── .nvmrc              # Node 버전 명세
+└── package.json         # 워크스페이스 구성
 ```
 
 ## 백엔드 구조 (`src/`)
